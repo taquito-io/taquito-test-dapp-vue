@@ -83,6 +83,6 @@ export const validateTezosAddress = (address: string): boolean => {
  * @returns The GitHub URL for the contract source file
  */
 export const buildGitHubContractUrl = (contractName: string): string => {
-  const repoUrl = "https://github.com/ecadlabs/taquito-test-dapp-vue";
+  const repoUrl = "https://github.com/taquito-io/taquito-test-dapp-vue";
   return `${repoUrl}/blob/main/src/contracts/uncompiled/${contractName}.jsligo`;
 };

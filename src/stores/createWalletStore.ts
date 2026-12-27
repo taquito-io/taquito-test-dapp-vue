@@ -185,7 +185,7 @@ export const createWalletStore = (
 
     /**
      * Wallet name and logo come from BeaconWallet.getWalletInfo(), added for
-     * https://github.com/ecadlabs/beacon-sdk-taquito-patches/issues/136.
+     * https://github.com/taquito-io/beacon-sdk-taquito-patches/issues/136.
      */
     const applyBeaconWalletDisplay = async (
       beaconWallet: BeaconWallet,

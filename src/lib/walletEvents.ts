@@ -124,8 +124,9 @@ export const formatBeaconError = (error: unknown): string => {
  * step, or `null` when the active provider signs in-memory without user
  * interaction in an external wallet.
  *
- * See https://github.com/ecadlabs/beacon-sdk-taquito-patches/issues/136 for the
- * upstream feature request to expose a typed `WalletInfo` API on `DAppClient`.
+ * See https://github.com/taquito-io/beacon-sdk-taquito-patches/issues/136 for
+ * the upstream feature request to expose a typed `WalletInfo` API on
+ * `DAppClient`.
  */
 export const getWalletConfirmationMessage = (
   provider?: WalletProvider,

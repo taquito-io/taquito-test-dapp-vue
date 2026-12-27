@@ -409,7 +409,7 @@ test("getWalletConfirmationMessage suppresses in-memory signers and uses active 
   );
 
   // createWalletStore.ts should type getProvider with WalletProvider, leave unknown Beacon
-  // peer names as undefined, and reference ecadlabs/beacon-sdk-taquito-patches/issues/136
+  // peer names as undefined, and reference taquito-io/beacon-sdk-taquito-patches/issues/136
   assert.match(
     createWalletStoreTs,
     /getProvider:\s*ComputedRef<WalletProvider\s*\|\s*undefined>/,
@@ -417,8 +417,8 @@ test("getWalletConfirmationMessage suppresses in-memory signers and uses active 
   );
   assert.match(
     createWalletStoreTs,
-    /ecadlabs\/beacon-sdk-taquito-patches\/issues\/136/,
-    "Expected createWalletStore.ts to reference ecadlabs/beacon-sdk-taquito-patches/issues/136",
+    /taquito-io\/beacon-sdk-taquito-patches\/issues\/136/,
+    "Expected createWalletStore.ts to reference taquito-io/beacon-sdk-taquito-patches/issues/136",
   );
   assert.doesNotMatch(
     createWalletStoreTs,
@@ -434,8 +434,8 @@ test("getWalletConfirmationMessage suppresses in-memory signers and uses active 
   // walletEvents.ts should reference #136 and not filter magic placeholder strings
   assert.match(
     walletEventsTs,
-    /ecadlabs\/beacon-sdk-taquito-patches\/issues\/136/,
-    "Expected walletEvents.ts to reference ecadlabs/beacon-sdk-taquito-patches/issues/136",
+    /taquito-io\/beacon-sdk-taquito-patches\/issues\/136/,
+    "Expected walletEvents.ts to reference taquito-io/beacon-sdk-taquito-patches/issues/136",
   );
   assert.doesNotMatch(
     walletEventsTs,
@@ -449,8 +449,8 @@ test("style.css anchors beacon-toast to viewport and references beacon-sdk-taqui
 
   assert.match(
     styleCss,
-    /ecadlabs\/beacon-sdk-taquito-patches\/issues\/134/,
-    "Expected src/style.css to reference ecadlabs/beacon-sdk-taquito-patches/issues/134",
+    /taquito-io\/beacon-sdk-taquito-patches\/issues\/134/,
+    "Expected src/style.css to reference taquito-io/beacon-sdk-taquito-patches/issues/134",
   );
   assert.match(
     styleCss,
