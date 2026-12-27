@@ -4,7 +4,7 @@
 
 ## Why this exists
 
-The Taquito Test dApp is how we validate that [Taquito](https://github.com/ecadlabs/taquito) actually works; not just in unit tests, but in real browser environments with real wallets on real testnets.
+The Taquito Test dApp is how we validate that [Taquito](https://github.com/taquito-io/taquito) actually works; not just in unit tests, but in real browser environments with real wallets on real testnets.
 
 **For the Taquito team**, it's our hands-on proving ground. Every release, we use this to verify the developer experience is solid and operations behave as expected.
 
@@ -76,7 +76,7 @@ Ushuaianet uses the public RPC endpoint `https://rpc.ushuaianet.teztnets.com`.
 
 ```bash
 # Clone the repository
-git clone https://github.com/ecadlabs/taquito-test-dapp-vue.git
+git clone https://github.com/taquito-io/taquito-test-dapp-vue.git
 cd taquito-test-dapp-vue
 
 # Install dependencies

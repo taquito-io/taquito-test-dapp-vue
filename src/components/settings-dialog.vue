@@ -357,6 +357,6 @@ const rpcBlockLevel = computed(() => settingsStore.rpcBlockLevel);
 const rpcHealthError = computed(() => settingsStore.rpcHealthError);
 const runningHealthCheck = computed(() => settingsStore.runningHealthCheck);
 
-const versionUrl = `https://github.com/ecadlabs/taquito-test-dapp-vue/releases/tag/${version}`;
-const shaUrl = `https://github.com/ecadlabs/taquito-test-dapp-vue/commit/${gitSha}`;
+const versionUrl = `https://github.com/taquito-io/taquito-test-dapp-vue/releases/tag/${version}`;
+const shaUrl = `https://github.com/taquito-io/taquito-test-dapp-vue/commit/${gitSha}`;
 </script>

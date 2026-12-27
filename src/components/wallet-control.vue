@@ -185,7 +185,7 @@
             <p class="text-muted-foreground leading-relaxed">
               Standard dApp wallet integration via
               <a
-                href="https://github.com/ecadlabs/beacon-sdk-taquito-patches"
+                href="https://github.com/taquito-io/beacon-sdk-taquito-patches"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="text-blue-500 hover:underline dark:text-blue-400"

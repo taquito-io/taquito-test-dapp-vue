@@ -355,7 +355,7 @@
 
           <!-- GitHub Repository -->
           <a
-            href="https://github.com/ecadlabs/taquito-test-dapp-vue"
+            href="https://github.com/taquito-io/taquito-test-dapp-vue"
             target="_blank"
             rel="noopener noreferrer"
             class="animate-on-scroll group rounded-lg border p-6 transition-all duration-250 hover:-translate-y-1 hover:border-gray-500/30 hover:shadow-xl hover:shadow-gray-500/10"

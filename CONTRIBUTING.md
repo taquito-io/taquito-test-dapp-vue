@@ -53,11 +53,11 @@ export const AvailableTests: Record<string, TestMetadata> = {
       contract: [
         {
           name: "My Cool Smart Contract",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/my-smart-contract.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/my-smart-contract.jsligo",
         },
       ],
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/my-new-test",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/my-new-test",
       taquitoDocumentation: "https://taquito.io/docs/smartcontracts",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/accounts.html#smart-contracts",

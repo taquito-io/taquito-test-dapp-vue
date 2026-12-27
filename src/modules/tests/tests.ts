@@ -49,7 +49,7 @@ export const AvailableTests: Record<string, TestMetadata> = {
     relatedTests: ["estimate-fees", "batch", "counter-contract"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/transfer",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/transfer",
       taquitoDocumentation: "https://taquito.io/docs/making_transfers",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/token_management.html",
@@ -100,11 +100,11 @@ export const AvailableTests: Record<string, TestMetadata> = {
       contract: [
         {
           name: "Counter Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/counter.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/counter.jsligo",
         },
       ],
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/counter",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/counter",
       taquitoDocumentation: "https://taquito.io/docs/smartcontracts",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/accounts.html#smart-contracts",
@@ -206,7 +206,7 @@ export const AvailableTests: Record<string, TestMetadata> = {
     requiredContracts: ["counter"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/increase-paid-storage",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/increase-paid-storage",
       taquitoDocumentation: "https://taquito.io/docs/increase_paid_storage",
       tezosDocumentation:
         "https://octez.tezos.com/docs/alpha/blocks_ops.html#manager-operations",
@@ -260,7 +260,7 @@ export const AvailableTests: Record<string, TestMetadata> = {
     ],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/estimate-fees",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/estimate-fees",
       taquitoDocumentation: "https://taquito.io/docs/estimate",
     },
     component: () =>
@@ -297,7 +297,7 @@ export const AvailableTests: Record<string, TestMetadata> = {
       "Delegation is only supported on L1 networks. Current network: __NETWORK__.",
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/delegation",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/delegation",
       taquitoDocumentation: "https://taquito.io/docs/set_delegate",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/baking_power.html#delegate-delegators-stakers",
@@ -359,7 +359,7 @@ Users can control their staked funds using the 'stake', 'unstake', and 'finalize
       "Staking is only supported on L1 networks. Current network: __NETWORK__.",
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/staking",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/staking",
       taquitoDocumentation: "https://taquito.io/docs/staking",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/baking_power.html#delegate-delegators-stakers",
@@ -444,7 +444,7 @@ Users can control their staked funds using the 'stake', 'unstake', and 'finalize
     requiredContracts: ["counter"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/batch",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/batch",
       taquitoDocumentation: "https://taquito.io/docs/batch_API/",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/blocks_ops.html#manager-operation-batches",
@@ -497,11 +497,11 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
       contract: [
         {
           name: "Verification Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/signature.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/signature.jsligo",
         },
       ],
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/sign-payload",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/sign-payload",
       taquitoDocumentation: "https://taquito.io/docs/signing/",
     },
     component: () =>
@@ -613,7 +613,7 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     requiredContracts: ["counter"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/transaction-limit",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/transaction-limit",
       taquitoDocumentation: "https://taquito.io/docs/transaction_limits/",
     },
     component: () =>
@@ -660,7 +660,7 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     relatedTests: ["counter-contract", "transaction-limit", "estimate-fees"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/failing-noop",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/failing-noop",
       taquitoDocumentation: "https://taquito.io/docs/failing_noop/",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/blocks_ops.html#failing-noop-operation",
@@ -711,7 +711,7 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     requiredContracts: ["counter"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/failing-contract",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/failing-contract",
       taquitoDocumentation: "https://taquito.io/docs/smartcontracts",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/accounts.html#smart-contracts",
@@ -760,7 +760,7 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     ],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/global-constants",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/global-constants",
       taquitoDocumentation: "https://taquito.io/docs/global_constant/",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/global_constants.html",
@@ -811,11 +811,11 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
       contract: [
         {
           name: "Complex Parameters Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/complex-parameters.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/complex-parameters.jsligo",
         },
       ],
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/complex-parameters",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/complex-parameters",
       taquitoDocumentation: "https://taquito.io/docs/complex_parameters/",
       tezosDocumentation:
         "https://octez.tezos.com/docs/seoul/michelson.html#data-structures",
@@ -963,11 +963,11 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     requiredContracts: ["metadata"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/contract-views",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/contract-views",
       contract: [
         {
           name: "Metadata Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/metadata.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/metadata.jsligo",
         },
       ],
       taquitoDocumentation: "https://taquito.io/docs/metadata-tzip16/",
@@ -1030,15 +1030,15 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     requiredContracts: ["metadata", "metadata-https"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/tzip16-metadata",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/tzip16-metadata",
       contract: [
         {
           name: "Metadata Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/metadata.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/metadata.jsligo",
         },
         {
           name: "Metadata HTTPS Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/metadata-https.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/metadata-https.jsligo",
         },
       ],
       taquitoDocumentation: "https://taquito.io/docs/metadata-tzip16/",
@@ -1080,15 +1080,15 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     requiredContracts: ["fa2-token", "balance-callback"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/fa2-token",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/fa2-token",
       contract: [
         {
           name: "FA2 Token Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/fa2-token.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/fa2-token.jsligo",
         },
         {
           name: "Balance Callback Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/balance-callback.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/balance-callback.jsligo",
         },
       ],
       taquitoDocumentation: "https://taquito.io/docs/tzip12/",
@@ -1213,11 +1213,11 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
       contract: [
         {
           name: "Events Contract Source",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/events-contract.jsligo",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/uncompiled/events-contract.jsligo",
         },
       ],
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/contract-events",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/contract-events",
       taquitoDocumentation: "https://taquito.io/docs/subscribe_event/",
       tezosDocumentation: "https://octez.tezos.com/docs/t024/event.html",
     },
@@ -1261,7 +1261,7 @@ Michelson implements an instruction called 'CHECK_SIGNATURE' that allows it to r
     relatedTests: ["transfer", "estimate-fees", "tzip16-metadata"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/viewing-blocks",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/viewing-blocks",
       taquitoDocumentation: "https://taquito.io/docs/rpc_package/",
       tezosDocumentation: "https://octez.tezos.com/docs/seoul/blocks_ops.html",
     },
@@ -1302,7 +1302,7 @@ The bridge uses Smart Rollup technology to enable cross-layer communication.`,
     relatedTests: ["transfer", "batch", "transaction-limit"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/etherlink-bridge",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/etherlink-bridge",
       taquitoDocumentation: "https://taquito.io/docs/smart_rollups/",
       tezosDocumentation: "https://docs.etherlink.com/bridging/bridging-tezos",
     },
@@ -1393,7 +1393,7 @@ The bridge uses Smart Rollup technology to enable cross-layer communication.`,
     relatedTests: ["transfer", "batch", "transaction-limit"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/tezlink-bridge",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/tezlink-bridge",
       taquitoDocumentation: "https://taquito.io/docs/smart_rollups/",
     },
     component: () =>
@@ -1441,11 +1441,11 @@ The bridge uses Smart Rollup technology to enable cross-layer communication.`,
       "Sapling is not supported on network __NETWORK__.",
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/sapling",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/sapling",
       contract: [
         {
           name: "Sapling Contract",
-          url: "https://github.com/ecadlabs/taquito-test-dapp-vue/blob/main/src/contracts/michelson/sapling.tz",
+          url: "https://github.com/taquito-io/taquito-test-dapp-vue/blob/main/src/contracts/michelson/sapling.tz",
         },
       ],
       taquitoDocumentation: "https://taquito.io/docs/sapling",
@@ -1517,10 +1517,10 @@ The bridge uses Smart Rollup technology to enable cross-layer communication.`,
     relatedTests: ["transfer", "sign-payload"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/beacon-ui",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/beacon-ui",
       taquitoDocumentation: "https://taquito.io/docs/wallet_API",
       tezosDocumentation:
-        "https://github.com/ecadlabs/beacon-sdk-taquito-patches",
+        "https://github.com/taquito-io/beacon-sdk-taquito-patches",
     },
     component: () => import("@/modules/tests/tests/beacon-ui/beacon-ui.vue"),
     icon: Languages,
@@ -1540,10 +1540,10 @@ The bridge uses Smart Rollup technology to enable cross-layer communication.`,
     requiredContracts: ["large-payload-sink"],
     documentation: {
       script:
-        "https://github.com/ecadlabs/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/large-payload",
+        "https://github.com/taquito-io/taquito-test-dapp-vue/tree/main/src/modules/tests/tests/large-payload",
       taquitoDocumentation: "https://taquito.io/docs/wallet_API",
       tezosDocumentation:
-        "https://github.com/ecadlabs/beacon-sdk-taquito-patches/pull/257",
+        "https://github.com/taquito-io/beacon-sdk-taquito-patches/pull/257",
     },
     component: () =>
       import("@/modules/tests/tests/large-payload/large-payload.vue"),
